@@ -32,3 +32,4 @@ Thanks you:
 - Turánszki János — for the WickedEngine.
 - YuRaNnNzZZ — adding of `-shaderapi` param.
 - LVutner — creating of Encoding code for Velocity.
+- Sam  — shader code of [s&box](https://github.com/Facepunch/sbox-public).
