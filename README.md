@@ -1,5 +1,5 @@
 # shaderapidx12
-Custom module allow to runs Garry's mod on DirectX 12 with 11_0 features. Shader model 6.4 used for broad GPUs support. Implementation based on DirectX 12 of [WickedEngine](https://github.com/turanszkij/wickedengine).
+Custom module that allow to runs Garry's mod on DirectX 12 with 11_0 features. Shader model 6.4 used for broad GPUs support. Implementation based on DirectX 12 of [WickedEngine](https://github.com/turanszkij/wickedengine).
 
 ## Usage
 ### Installation guide
