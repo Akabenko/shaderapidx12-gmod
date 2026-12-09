@@ -1,0 +1,10 @@
+### Installation Guide
+1. Extract achive to `steamapps\common\GarrysMod` folder.
+2. Open GMod properties, select either **Default Public** or **dev** version in "Game Versions & Betas"
+3. Add lauch command line: `-shaderapi shaderapidx12`
+<br>**x86-64 version causes "Missing shader API" error. Switch to Default  Public/dev version of the game**
+
+### Technical support:
+[Discord of GShaders](https://discord.gg/gshaders), use `#shaderapidx12-update` threads with discussion.
+
+
