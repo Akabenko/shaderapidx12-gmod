@@ -11,4 +11,4 @@
 Custom module allow to runs Garry's mod on DirectX 12 with 11_0 features. Shader model 6.4 used for broad GPUs support.
 
 ## Creating own shaders
-You can compile shader model 6.X shaders for [Screenspace_General](https://developer.valvesoftware.com/wiki/Screenspace_General), using [SCell555 dxc ShaderCompile](https://github.com/SCell555/ShaderCompile/tree/dxc).
+You can compile shader model 6.X shaders for [Screenspace_General](https://developer.valvesoftware.com/wiki/Screenspace_General), using [SCell555 dxc ShaderCompile](https://github.com/SCell555/ShaderCompile/releases/tag/build_235_20231013.2).
