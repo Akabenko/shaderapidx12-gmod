@@ -4,6 +4,8 @@
 3. Add lauch command line: `-shaderapi shaderapidx12`
 <br>**x86-64 version causes "Missing shader API" error. Switch to Default  Public/dev version of the game**
 
+
+
 ### Technical support
 [Discord of GShaders](https://discord.gg/gshaders), use `#shaderapidx12-update` threads with discussion.
 ### Linux usage
@@ -11,6 +13,7 @@ Use Proton instead of the native Linux build, for DX12 add this to the launch op
 ```cpp
 WINEDLLOVERRIDES="wsock32=n,b" %command% -shaderapi shaderapidx12
 ```
+`wsock32.dll` runs runtime hex patches to add `-shaderapi` launch param for `launcher.dll`. Prev shaderapis like shaderapidx11 replaced the `launcher.dll`, and every Gmod update undo this file. So we use runtime patch of launcher. [Add -shaderapi (-shaderdll) param for launcher.dll #3253](https://github.com/Facepunch/garrysmod-requests/issues/3253) Closed as not planned.
 # shaderapidx12
 Custom module allow to runs Garry's mod on DirectX 12 with 11_0 features. Shader model 6.4 used for broad GPUs support.
 
