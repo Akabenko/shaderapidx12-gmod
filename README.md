@@ -29,6 +29,6 @@ You can compile shader model 6.X shaders for [Screenspace_General](https://devel
 
 ## Credits
 Thanks you:
-- turanszkij  — for the WickedEngine.
+- Turánszki János — for the WickedEngine.
 - YuRaNnNzZZ — adding of `-shaderapi` param.
 - LVutner — creating of Encoding code for Velocity.
