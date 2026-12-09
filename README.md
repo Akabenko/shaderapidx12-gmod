@@ -4,7 +4,7 @@
 3. Add lauch command line: `-shaderapi shaderapidx12`
 <br>**x86-64 version causes "Missing shader API" error. Switch to Default  Public/dev version of the game**
 
-### Technical support:
+### Technical support
 [Discord of GShaders](https://discord.gg/gshaders), use `#shaderapidx12-update` threads with discussion.
 
 # shaderapidx12
