@@ -15,7 +15,7 @@ WINEDLLOVERRIDES="wsock32=n,b" %command% -shaderapi shaderapidx12
 ```
 `wsock32.dll` runs runtime hex patch to add `-shaderapi` launch param for `launcher.dll`. Prev shaderapis like shaderapidx11 replaced the `launcher.dll`, and every Gmod update undo this file. So we use runtime patch of launcher. [Add -shaderapi (-shaderdll) param for launcher.dll #3253](https://github.com/Facepunch/garrysmod-requests/issues/3253) Closed as not planned.
 # shaderapidx12
-Custom module allow to runs Garry's mod on DirectX 12 with 11_0 features. Shader model 6.4 used for broad GPUs support.
+Custom module allow to runs Garry's mod on DirectX 12 with 11_0 features. Shader model 6.4 used for broad GPUs support. Implementation based on DirectX 12 of [WickedEngine](https://github.com/turanszkij/wickedengine).
 
 ## System requirements
 
@@ -28,5 +28,7 @@ Custom module allow to runs Garry's mod on DirectX 12 with 11_0 features. Shader
 You can compile shader model 6.X shaders for [Screenspace_General](https://developer.valvesoftware.com/wiki/Screenspace_General), using [SCell555 dxc ShaderCompile](https://github.com/SCell555/ShaderCompile/releases/tag/build_235_20231013.2).
 
 ## Credits
+Thanks you:
+- turanszkij  — for the WickedEngine.
 - YuRaNnNzZZ — adding of `-shaderapi` param.
 - LVutner — creating of Encoding code for Velocity.
