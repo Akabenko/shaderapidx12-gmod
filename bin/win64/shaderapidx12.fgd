@@ -1,0 +1,137 @@
+//-------------------------------------------------------------------------
+// Cascade light
+//-------------------------------------------------------------------------
+
+@PointClass base(Targetname, EnableDisable) iconsprite("editor/shadow_control.vmt") = env_cascade_light : 
+	"An entity to control the sunlight that casts cascaded shadows in the map."
+[
+	angles(string) : "Pitch Yaw Roll (Y Z X)" : "50 40 0" : "This is the shadow casting direction. Pitch is rotation around the Y axis, yaw is the rotation around the Z axis, and roll is the rotation around the X axis. (Note that pitch is negated vs. light_environment's pitch.)"
+
+	color(color255) : "Light Color" : "255 255 255 1" : "This is the color of the sunlight."
+	maxshadowdistance(float) : "Max Shadow Distance" : 400 : "Maximum dynamic shadow distance. Higher values are slower, default on PC is 400 units."
+	uselightenvangles(boolean) : "Use light_environment's angles" : 1 : "If true, the CSM shadow angles are automatically harvested from the light_environment's angles. If false, this entity's angles are used."
+
+	// Inputs
+	input LightColor(color255) : "Set the light color."
+	input SetAngles(string) : "Set the sun direction."
+]
+
+//-------------------------------------------------------------------------
+// Parallax cubemap
+//-------------------------------------------------------------------------
+
+@PointClass color(0 0 255) sidelist(sides) iconsprite("editor/env_cubemap.vmt") = env_cubemap : 
+	"An entity that creates a sample point for the Cubic Environment Map."
+[
+	cubemapsize(choices) : "Cubemap Size" : 0 =
+	[
+		0 : "Default"
+		1 : "1x1"
+		2 : "2x2"
+		3 : "4x4"
+		4 : "8x8"
+		5 : "16x16"
+		6 : "32x32"
+		7 : "64x64"
+		8 : "128x128"
+		9 : "256x256"
+		10 : "512x512"
+	]
+	sides(sidelist) : "Brush faces": : "(Optional) Brushes faces to directly attach to the env_cubemap. Press Pick then click on faces in the 3D View to select them. Use CTRL while clicking to add or remove from the selection."
+	parallaxobb(target_destination) : "Cubemap Bounds" : : "(Optional) assigns this cubemap a bounding box for parallax correction (brush entity tied to parallax_obb)."
+]
+
+@SolidClass = parallax_obb
+[
+	targetname(target_source) : "Name" : : "The name that other entities refer to this entity by."
+]
+
+//-------------------------------------------------------------------------
+// Parallax cubemap for static props, static prop scale, static prop color
+//-------------------------------------------------------------------------
+
+@BaseClass base(Targetname, Angles, DXLevelChoice, Skin, BaseFadeProp) = prop_static_base
+[
+	model(*studio) : "World model" : "" : "The model this entity should use."
+	solid(choices) : "Collisions" : 6 : "How the entity should collide with others." =
+	[
+		0: "Not Solid"
+		2: "Use Bounding Box"
+		6: "Use VPhysics"
+	]
+	disableshadows(choices) : "Disable Shadows" : 0 : "Static and dynamic shadow casting from the sun. Not projected textures!" =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+
+	screenspacefade(choices) : "Screen Space Fade" : 0 : "The method by which the fading distance should be determined. If 'No', the fade distances is the distance from the player's view to the object, in inches. If 'Yes', the fade distance is the size of the object onscreen, in pixels." =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	fademindist(float) : "Start Fade Dist/Pixels" : -1 : "Distance at which the prop starts to fade (<0 = use fademaxdist). If 'Screen Space Fade' is selected, this represents the number of pixels wide covered by the prop when it starts to fade."
+	fademaxdist(float) : "End Fade Dist/Pixels" : 0 : "Maximum distance at which the prop is visible (0 = don't fade out). If 'Screen Space Fade' is selected, this represents the *minimum* number of pixels wide covered by the prop when it fades."
+
+	lightingorigin(target_destination) : "Lighting Origin" : "" : "Select an info_lighting to specify a location to sample lighting from, instead of using this entity's origin."
+	
+	disablevertexlighting(choices) : "Disable Vertex Lighting" : 0 : "Whether to disable vertex lighting for this static prop. Vertex Lighting requires vrad.exe to be ran with -StaticPropLighting parameter." =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	disableselfshadowing(choices) : "Disable Self-Shadowing for VL" : 0 : "Disable Self-Shadowing with vertex lighting" =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	ignorenormals(choices) : "Ignore Surface Normals for VL" : 0 : "Ignore surface normal for computing vertex lighting" =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+
+	generatelightmaps(choices) : "Generate lightmaps" : 0 : "Generate and use lightmaps for this static prop. The model must not have overlapping UVs! Requires vrad.exe to be ran with -StaticPropLighting parameter." =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	enablelightbounce(choices) : "Enable Bounced Lighting" : 0 : "Whether VRAD should create indirect lighting from this prop. Requires vrad.exe to be ran with -StaticPropBounce 3 parameter." =
+	[
+		0 : "No"
+		1 : "Yes"
+	]
+	lightmapresolutionx(integer) : "Lightmap Resolution X" : 32 : "The resolution of the generated lightmap in the X (or U) direction (only used if Generate Lightmaps is Yes)"
+	lightmapresolutiony(integer) : "Lightmap Resolution Y" : 32 : "The resolution of the generated lightmap in the Y (or V) direction (only used if Generate Lightmaps is Yes)"
+
+	uniformscale(float) : "Uniform Scale Override" : 1 : "Resize the static prop."
+	rendercolor(color255) : "Color (R G B)" : "255 255 255"
+]
+
+//-------------------------------------------------------------------------
+// Volimetric light
+//-------------------------------------------------------------------------
+
+@PointClass base(Angles) iconsprite("editor/light_env.vmt") = light_environment : 
+	"Sets the color and angle of the light from the sun and sky."
+[
+	pitch(integer) : "Pitch" : 0 : "The downward pitch of the light from the sun. 0 is horizontal, -90 is straight down."
+	_light(color255) : "Brightness" : "255 255 255 200"
+	_ambient(color255) : "Ambient" : "255 255 255 20"
+	_lightHDR(color255) : "BrightnessHDR" : "-1 -1 -1 1"
+	_lightscaleHDR(float) : "BrightnessScaleHDR" : "1" : "Amount to scale the light by when compiling for HDR."
+	_ambientHDR(color255) : "AmbientHDR" : "-1 -1 -1 1"
+	_AmbientScaleHDR(float) : "AmbientScaleHDR" : "1" : "Amount to scale the ambient light by when compiling for hdr."
+	SunSpreadAngle(float) : "SunSpreadAngle" : 0 : "The angular extent of the sun for casting soft shadows. Higher numbers are more diffuse. 5 is a good starting value."
+	volumetrics(choices) : "Volumetric Effects" : 0 : "Volumetric effects: global volumetric fog (sun shafts)." =
+	[
+		0 : "Disabled"
+		1 : "Sun Shafts"
+	]
+	
+	vol_brightness(float) : "Volumetric Brightness" : "5.0" : "The brightness of sun shafts."
+	vol_extinction(float) : "Extinction Coeff" : "0.08" : "The extinction of volumetric effect."
+	vol_scattering(float) : "Scattering Coeff" : "0.4" : "The coefficient of light scattering through the air."
+	vol_mie(float) : "Mie Coeff" : "0.5" : "The coefficient of Mie (sun) scattering."
+	vol_samples(integer) : "Quality Samples" : 16 : "How many of light steps will be taken per pixel. Affects performance. Use lower values whenever possible."
+]
