@@ -7,4 +7,5 @@
 ### Technical support:
 [Discord of GShaders](https://discord.gg/gshaders), use `#shaderapidx12-update` threads with discussion.
 
-
+# shaderapidx12
+Custom module allow to runs Garry's mod on DirectX 12 with 12_0 features. Shader model 6.4 used for broad GPUs support. Used [SCell555 ShaderCompile](https://github.com/SCell555/ShaderCompile/tree/dxc).
