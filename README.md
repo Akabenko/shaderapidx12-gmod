@@ -47,7 +47,7 @@ You can compile shader model 6.X shaders for [Screenspace_General](https://devel
 ## Credits
 Thanks you:
 - Turánszki János — for the [WickedEngine](https://github.com/turanszkij/wickedengine).
-- - ShiroDkxtro2 — [LUX Shaders](https://github.com/LUX-Shaders-Team/LUX-Shaders).
+- ShiroDkxtro2 — [LUX Shaders](https://github.com/LUX-Shaders-Team/LUX-Shaders).
 - YuRaNnNzZZ — adding of `-shaderapi` param.
 - Sam  — shader code of [s&box](https://github.com/Facepunch/sbox-public).
 - LVutner — creating of Encoding code for Velocity.
