@@ -39,7 +39,7 @@ HLMV and HLMV++ supports `-shaderapi` launch param by default. Its allow to laun
 || Minimum | Recommended |
 |--| ------------- | ------------- |
 |Operating system (OS)| Windows 10 build 19041.388 or Linux with Proton, using VK3D | Windows 10 22H2 or Windows 11 |
-|Video card (GPU)| Direct3D 12 capable with 11_0 features<br>AMD RX Vega 7 iGPU<br>or equivalentwith support for Shader Model 6.4 | Direct3D 12 capable<br>AMD Radeon RX 580 |
+|Video card (GPU)| Direct3D 12 capable with 11_0 features<br>AMD RX Vega 7 iGPU<br>or equivalentwith support for Shader Model 6.4 | Direct3D 12 capable<br>AMD Radeon RX 580<br>or equivalentwith support for Shader Model 6.7 |
 
 ## Creating own shaders
 You can compile shader model 6.X shaders for [Screenspace_General](https://developer.valvesoftware.com/wiki/Screenspace_General), using [SCell555 dxc ShaderCompile](https://github.com/SCell555/ShaderCompile/releases/tag/build_235_20231013.2).
