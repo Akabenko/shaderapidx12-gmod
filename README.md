@@ -3,7 +3,7 @@
   <a href="https://discord.gg/gshaders" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/discord/678074864346857482?label=discord&logo=Discord&logoColor=%23FFFFFF" alt="Discord" /></a>
 </div>
 
-Custom module that allow to runs Garry's mod on DirectX 12 with 11_0 features. Shader model 6.4 used for broad GPUs support. Implementation based on DirectX 12 of [WickedEngine](https://github.com/turanszkij/wickedengine).
+Custom module that allow to runs Garry's mod on DirectX 12 with 11_0 features. Shader model 6.4 used for broad GPUs support. Implementation based on DirectX 12 of [WickedEngine](https://github.com/turanszkij/wickedengine). Shaders based on [Source SDK 2013](https://github.com/ValveSoftware/source-sdk-2013/tree/master).
 ## Usage
 ### Installation guide
 1. Extract achive to `steamapps\common\GarrysMod` folder.
