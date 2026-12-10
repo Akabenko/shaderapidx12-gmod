@@ -17,7 +17,11 @@ WINEDLLOVERRIDES="wsock32=n,b" %command% -shaderapi shaderapidx12
 `wsock32.dll` runs runtime hex patch to add `-shaderapi` launch param for `launcher.dll`. Prev shaderapis like shaderapidx11 replaced the `launcher.dll`, and every Gmod update undo this file. So we use runtime patch of launcher. [Add -shaderapi (-shaderdll) param for launcher.dll #3253](https://github.com/Facepunch/garrysmod-requests/issues/3253) Closed as not planned.
 ### HLMV usage
 HLMV and HLMV++ supports `-shaderapi` launch param by default. Its allow to launch HLMV on DX12 by the same way as Gmod.
-
+# Features
+**VTF version v7.6**
+<br>Use [VTFEdit++](https://github.com/ficool2/VTFLib/tree/master) or [MareTF](https://github.com/craftablescience/MareTF/tree/mane) to create textures. MareTF also allow to create Titanfall BC7 BC6H as 7.5. Supported all ficool2's formats.
+<br>[Parallax corrected cubemaps](https://developer.valvesoftware.com/wiki/Parallax_obb)
+<br>Use [vbsp++](https://ficool2.github.io/HammerPlusPlus-Website/tools.html).
 ## System requirements
 
 || Minimum | Recommended |
