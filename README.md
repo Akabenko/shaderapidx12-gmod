@@ -18,7 +18,7 @@ WINEDLLOVERRIDES="wsock32=n,b" %command% -shaderapi shaderapidx12
 ### HLMV usage
 HLMV and HLMV++ supports `-shaderapi` launch param by default. Its allow to launch HLMV on DX12 by the same way as Gmod.
 ### Not supported:
-**Hammer** (dont has `-shaderapi`), **Hammer++** (not ported to main branch), **Reshade** (soon), **DXVK** (not created for DX12, use VK3D).
+**Hammer** (dont has `-shaderapi`), **Hammer++** (not ported to main branch), **Reshade** (soon), **DXVK** (not created for DX12, use VK3D). `dxgi.dll` from DXVK will cause crash.
 # Features
 - **VTF version v7.6**
 <br>Use [VTFEdit++](https://github.com/ficool2/VTFLib/tree/master) or [MareTF](https://github.com/craftablescience/MareTF/tree/mane) to create textures. MareTF also allow to create Titanfall BC7 BC6H as 7.5. Supported all ficool2's formats.
