@@ -27,7 +27,7 @@ HLMV and HLMV++ supports `-shaderapi` launch param by default. Its allow to laun
 <br>Use [VTFEdit++](https://github.com/ficool2/VTFLib/tree/master) or [MareTF](https://github.com/craftablescience/MareTF/tree/mane) to create textures. MareTF also allow to create Titanfall BC7 BC6H as 7.5. Supported all ficool2's formats.
 - **[Parallax corrected cubemaps](https://developer.valvesoftware.com/wiki/Parallax_obb)**
 <br>Use [VBSP++](https://ficool2.github.io/HammerPlusPlus-Website/tools.html).
-- [PBR](https://developer.valvesoftware.com/wiki/PBR_(Strata_shader)) shader
+- **[PBR](https://developer.valvesoftware.com/wiki/PBR_(Strata_shader)) shader**
 <br>Introduces a new PBR shader that attempts to create realistic reactions to light, including MRAO (Metal-Roughness Ambient Occlusion).
 <br>[Parallax Occlusion Mapping](https://developer.valvesoftware.com/wiki/Parallax_mapping) to add pseudo-3D illusion of depth into textures, adding more realism and detail without ballooning polygon count.
 - **G-Buffer**
