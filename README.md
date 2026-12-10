@@ -32,7 +32,7 @@ HLMV and HLMV++ supports `-shaderapi` launch param by default. Its allow to laun
 <br>[Parallax Occlusion Mapping](https://developer.valvesoftware.com/wiki/Parallax_mapping) to add pseudo-3D illusion of depth into textures, adding more realism and detail without ballooning polygon count.
 - **G-Buffer**
 - **Cascade Shadow Mapping**
-<br>Use [VRAD++](https://ficool2.github.io/HammerPlusPlus-Website/tools.html).
+<br>Use [VRAD++](https://ficool2.github.io/HammerPlusPlus-Website/tools.html). [env_cascade_light](https://developer.valvesoftware.com/wiki/Env_cascade_light) provides dynamic, high-resolution cascade shadow mapping for the outdoor light of [light_environment](https://developer.valvesoftware.com/wiki/Light_environment).
 - **[Bicubic](https://en.wikipedia.org/wiki/Bicubic) lightmap filtering**
 ## System requirements
 
