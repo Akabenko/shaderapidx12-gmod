@@ -37,6 +37,7 @@ HLMV and HLMV++ supports `-shaderapi` launch param by default. Its allow to laun
 <br>[Parallax Occlusion Mapping](https://developer.valvesoftware.com/wiki/Parallax_mapping) to add pseudo-3D illusion of depth into textures, adding more realism and detail without ballooning polygon count. Ported from [Alien Swarm: Reactive Drop](https://github.com/ReactiveDrop/reactivedrop_public_src/commit/6fded2eb012b5f832e8cb5226c2e781d387cec08) with Strata Source additions with reversed features from Momentium mode with [Preintegrated Subsurface Scattering](https://www.slideshare.net/slideshow/penner-preintegrated-skin-rendering-siggraph-2011-advances-in-realtime-rendering-course/13966747), implementation from [WhiteRedDragons sfm_pbr_additions](https://github.com/WhiteRedDragons/sfm_pbr_additions).
 - **G-Buffer**
 - **Cascade Shadow Mapping**
+With OptimizedPCF 3x3 filtering from [MJP Shadows](https://github.com/TheRealMJP/Shadows).
 <br>Use [VRAD++](https://ficool2.github.io/HammerPlusPlus-Website/tools.html). [env_cascade_light](https://developer.valvesoftware.com/wiki/Env_cascade_light) provides dynamic, high-resolution cascade shadow mapping for the outdoor light of [light_environment](https://developer.valvesoftware.com/wiki/Light_environment).
 - **[Bicubic](https://en.wikipedia.org/wiki/Bicubic) lightmap filtering**
 ## System requirements
