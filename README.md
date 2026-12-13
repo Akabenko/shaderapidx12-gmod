@@ -43,7 +43,7 @@ HLMV and HLMV++ supports `-shaderapi` launch param by default. Its allow to laun
 
 || Minimum | Recommended |
 |--| ------------- | ------------- |
-|Operating system (OS)| Windows 10 or Linux with Proton, using VK3D | Windows 10 22H2 or Windows 11 |
+|Operating system (OS)| Windows 10 or Linux with Proton, using [VKD3D](https://github.com/Akabenko/shaderapidx12-gmod#vkd3d-dxvk) | Windows 10 22H2 or Windows 11 |
 |Video card (GPU)| Direct3D 12 capable with 11_0 features<br>AMD RX Vega 7 iGPU<br>or equivalentwith support for Shader Model 6.4 | Direct3D 12 capable<br>AMD Radeon RX 580 |
 
 ## Creating own shaders
