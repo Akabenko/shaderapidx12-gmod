@@ -22,7 +22,7 @@ WINEDLLOVERRIDES="wsock32=n,b" %command% -shaderapi shaderapidx12
 For Vulkan wrapper usage, use:
 1. `d3d12.dll` and `d3d12core.dll` from [VKD3D](https://github.com/HansKristian-Work/vkd3d-proton).
 2. `dxgi.dll` from [DXVK](https://github.com/doitsujin/dxvk/releases).
-Game will not start without `dxgi.dll` from DXVK. Place files to `steamapps\common\GarrysMod\win64` folder.
+<br>Game will not start without `dxgi.dll` from DXVK. Place files to `steamapps\common\GarrysMod\win64` folder.
 ## HLMV usage
 HLMV and HLMV++ supports `-shaderapi` launch param by default. Its allow to launch HLMV on DX12 by the same way as Gmod.
 ## Not supported:
