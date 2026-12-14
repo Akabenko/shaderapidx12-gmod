@@ -29,7 +29,9 @@ Early-Z
 Hi-Z
 Occlusion Culling
 Screen Space Planar Reflections
-G-Buffer
+G-Buffer with MSAA support
+Octahedron normal vector encoding
+Encoded Velocity Buffer
 Bicubic Lightmaps
 BC7 BC6H support
 VTF version v7.6
