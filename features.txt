@@ -1,0 +1,33 @@
+Feature list
+------------
+
+DirectX 12 renderer
+Slug
+PBR
+Physical Based Bloom
+Motion Blur (Camera + Per Object)
+Soft particles blending
+Instanced rendering
+MSAA
+FXAA
+SMAA
+Spotlights + shadow maps
+Point lights + shadow dual paraboloids
+Soft shadows (PCF)
+Screen Space Ambient Occlusion (HBAO+, GTAO)
+Forward renderer
+Clustered shading
+Reversed Z-buffer
+WBOIT
+Volumetric light scattering
+Parallax-corrected environment maps
+Texture streaming
+Parallax Occlusion Mapping
+Cascade Shadow Mapping
+Cached Shadows
+Early-Z
+Hi-Z
+Occlusion Culling
+Screen Space Planar Reflections
+G-Buffer
+Bicubic Lightmaps
