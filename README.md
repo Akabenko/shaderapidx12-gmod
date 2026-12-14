@@ -22,9 +22,9 @@ WINEDLLOVERRIDES="wsock32=n,b" %command% -shaderapi shaderapidx12
 For Vulkan wrapper usage, use:
 1. Download last release of [VKD3D](https://github.com/HansKristian-Work/vkd3d-proton).
 2. Install `d3d12core.dll` to `steamapps\common\GarrysMod\`.
-3. Install `d3d12.dll` to `steamapps\common\GarrysMod\`**win64**.
+3. Install `d3d12.dll` to `steamapps\common\GarrysMod\bin\`**win64**.
 4. Download last release of [DXVK](https://github.com/doitsujin/dxvk/releases).
-5. Install `dxgi.dll` to `steamapps\common\GarrysMod\`**win64**.
+5. Install `dxgi.dll` to `steamapps\common\GarrysMod\bin\`**win64**.
 <br>Game will not start without `dxgi.dll` from DXVK. See [Using vkd3d-proton](https://github.com/HansKristian-Work/vkd3d-proton#using-vkd3d-proton). You can place `d3d12core.dll` to `steamapps\common\GarrysMod\win64`, but then `System32\D3D12Core.dll` can override the `d3d12core.dll`, so use `steamapps\common\GarrysMod\` folder for `d3d12core.dll` file.
 ## HLMV usage
 HLMV and HLMV++ supports `-shaderapi` launch param by default. Its allow to launch HLMV on DX12 by the same way as Gmod.
