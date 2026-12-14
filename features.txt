@@ -35,3 +35,4 @@ Encoded Velocity Buffer
 Bicubic Lightmaps
 BC7 BC6H support
 VTF version v7.6
+Low latency
