@@ -31,3 +31,5 @@ Occlusion Culling
 Screen Space Planar Reflections
 G-Buffer
 Bicubic Lightmaps
+BC7 BC6H support
+VTF version v7.6
