@@ -4,6 +4,7 @@ Feature list
 DirectX 12 renderer
 Slug
 PBR
+Preintegrated Subsurface Scattering
 Physical Based Bloom
 Motion Blur (Camera + Per Object)
 Soft particles blending
