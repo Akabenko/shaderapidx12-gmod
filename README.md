@@ -31,6 +31,7 @@ HLMV and HLMV++ supports `-shaderapi` launch param by default. Its allow to laun
 ## Not supported:
 **Hammer** (dont has `-shaderapi`), **Hammer++** (not ported to main branch), **Reshade** (soon), **DXVK** (not created for DX12, use VK3D). `dxgi.dll` from DXVK without `d3d12.dll` from VK3D3 will cause the crash.
 # Features
+[Full list of features](features.txt)<br/>
 - **VTF version v7.6**
 <br>Use [VTFEdit++](https://github.com/ficool2/VTFLib/tree/master) or [MareTF](https://github.com/craftablescience/MareTF/tree/mane) to create textures. MareTF also allow to create Titanfall BC7 BC6H as 7.5. Supported all ficool2's formats.
 - **[Parallax corrected cubemaps](https://github.com/Akabenko/shaderapidx12-gmod/wiki#parallax-corrected-cubemaps)**
@@ -43,6 +44,7 @@ HLMV and HLMV++ supports `-shaderapi` launch param by default. Its allow to laun
 With OptimizedPCF 3x3 filtering from [MJP Shadows](https://github.com/TheRealMJP/Shadows).
 <br>Use [VRAD++](https://ficool2.github.io/HammerPlusPlus-Website/tools.html). [env_cascade_light](https://developer.valvesoftware.com/wiki/Env_cascade_light) provides dynamic, high-resolution cascade shadow mapping for the outdoor light of [light_environment](https://developer.valvesoftware.com/wiki/Light_environment).
 - **[Bicubic](https://en.wikipedia.org/wiki/Bicubic) lightmap filtering**
+
 ## System requirements
 
 || Minimum | Recommended |
