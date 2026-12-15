@@ -16,6 +16,7 @@ Spotlights + shadow maps
 Point lights + shadow dual paraboloids
 Soft shadows (PCF)
 Screen Space Ambient Occlusion (HBAO+, GTAO)
+Contact Shadows
 Forward renderer
 Clustered shading
 Reversed Z-buffer
