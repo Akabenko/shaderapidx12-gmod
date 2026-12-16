@@ -17,7 +17,7 @@ Point lights + shadow dual paraboloids
 Soft shadows (PCF)
 Screen Space Ambient Occlusion (HBAO+, GTAO)
 Contact Shadows
-Screen Space Sun Shafts as Occlusion Method and Bloom Method
+Screen Space Sun Shafts (Occlusion Method, Bloom Method)
 Forward renderer
 Clustered shading
 Reversed Z-buffer
