@@ -25,7 +25,7 @@ WBOIT
 Volumetric light scattering
 Parallax-corrected environment maps
 Texture streaming
-Parallax Occlusion Mapping
+Parallax Occlusion Mapping with self-shadowing
 Cascade Shadow Mapping
 Cached Shadows
 Early-Z
