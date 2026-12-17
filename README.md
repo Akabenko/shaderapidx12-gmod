@@ -20,7 +20,7 @@ WINEDLLOVERRIDES="wsock32=n,b" %command% -shaderapi shaderapidx12
 `wsock32.dll` runs runtime hex patch to add `-shaderapi` launch param for `launcher.dll`. Prev shaderapis like shaderapidx11 replaced the `launcher.dll`, and every Gmod update undo this file. So we use runtime patch of launcher. [Add -shaderapi (-shaderdll) param for launcher.dll #3253](https://github.com/Facepunch/garrysmod-requests/issues/3253) Closed as not planned.
 ## VKD3D DXVK
 For Vulkan wrapper usage, use:
-1. Download last release of [VKD3D](https://github.com/HansKristian-Work/vkd3d-proton).
+1. Download [last release](https://github.com/Akabenko/shaderapidx12-gmod/releases) of [VKD3D](https://github.com/HansKristian-Work/vkd3d-proton).
 2. Install `d3d12core.dll` to `steamapps\common\GarrysMod\`.
 3. Install `d3d12.dll` to `steamapps\common\GarrysMod\bin\`**win64**.
 4. Download last release of [DXVK](https://github.com/doitsujin/dxvk/releases).
