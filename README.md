@@ -6,9 +6,10 @@
 Custom module that allow to runs Garry's mod on DirectX 12 with 11_0 features. Shader model 6.4 used for broad GPUs support. Implementation based on DirectX 12 of [WickedEngine](https://github.com/turanszkij/wickedengine). Shaders based on [Source SDK 2013](https://github.com/ValveSoftware/source-sdk-2013/tree/master), [LUX](https://github.com/LUX-Shaders-Team/LUX-Shaders) and [s&box](https://github.com/Facepunch/sbox-public).
 # Usage
 ## Installation guide
-1. Extract achive to `steamapps\common\GarrysMod` folder.
-2. Open GMod properties, select either **Default Public** or **dev** version in "Game Versions & Betas"
-3. Add lauch command line: `-shaderapi shaderapidx12`
+1. Download [last release](https://github.com/Akabenko/shaderapidx12-gmod/releases).
+2. Extract achive to `steamapps\common\GarrysMod` folder.
+3. Open GMod properties, select either **Default Public** or **dev** version in "Game Versions & Betas"
+4. Add lauch command line: `-shaderapi shaderapidx12`
 <br>**x86-64 version causes "Missing shader API" error. Switch to Default  Public/dev version of the game**
 ## Technical support
 [Discord of GShaders](https://discord.gg/gshaders), use `#shaderapidx12-update` threads with discussion.
@@ -20,7 +21,7 @@ WINEDLLOVERRIDES="wsock32=n,b" %command% -shaderapi shaderapidx12
 `wsock32.dll` runs runtime hex patch to add `-shaderapi` launch param for `launcher.dll`. Prev shaderapis like shaderapidx11 replaced the `launcher.dll`, and every Gmod update undo this file. So we use runtime patch of launcher. [Add -shaderapi (-shaderdll) param for launcher.dll #3253](https://github.com/Facepunch/garrysmod-requests/issues/3253) Closed as not planned.
 ## VKD3D DXVK
 For Vulkan wrapper usage, use:
-1. Download [last release](https://github.com/Akabenko/shaderapidx12-gmod/releases) of [VKD3D](https://github.com/HansKristian-Work/vkd3d-proton).
+1. Download last release of [VKD3D](https://github.com/HansKristian-Work/vkd3d-proton).
 2. Install `d3d12core.dll` to `steamapps\common\GarrysMod\`.
 3. Install `d3d12.dll` to `steamapps\common\GarrysMod\bin\`**win64**.
 4. Download last release of [DXVK](https://github.com/doitsujin/dxvk/releases).
