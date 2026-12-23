@@ -14,6 +14,7 @@ FXAA
 SMAA
 Spotlights + shadow maps
 Point lights + shadow dual paraboloids
+Radiance Cascades
 Soft shadows (PCF)
 Screen Space Ambient Occlusion (HBAO+, GTAO)
 Contact Shadows
