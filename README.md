@@ -30,7 +30,7 @@ For Vulkan wrapper usage, use:
 ## HLMV usage
 HLMV and HLMV++ supports `-shaderapi` launch param by default. Its allow to launch HLMV on DX12 by the same way as Gmod.
 ## Not supported:
-**Hammer** (dont has `-shaderapi`), **Hammer++** (not ported to main branch), **Reshade** (soon), **DXVK** (not created for DX12, use VK3D). `dxgi.dll` from DXVK without `d3d12.dll` from VK3D3 will cause the crash.
+**Hammer** (dont has `-shaderapi`), **Hammer++** (not ported to main branch), **Reshade** (soon), **DXVK** (not created for DX12, use VK3D). `dxgi.dll` from DXVK without `d3d12.dll` from VK3D3 will cause the crash. `dxgi.dll` from ReShade without `d3d12.dll` cause the crash. 
 # Features
 [Full list of features](features.txt)<br/>
 - **VTF version v7.6**
