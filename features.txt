@@ -15,7 +15,7 @@ SMAA
 Spotlights + shadow maps
 Point lights + shadow dual paraboloids
 Radiance Cascades
-Soft shadows (PCF)
+Non-linearly Quantized Moment Shadow Maps
 Screen Space Ambient Occlusion (HBAO+, GTAO)
 Contact Shadows
 Screen Space Sun Shafts (Occlusion Method, Bloom Method)
@@ -28,6 +28,7 @@ Parallax-corrected environment maps
 Texture streaming
 Parallax Occlusion Mapping with self-shadowing
 Cascade Shadow Mapping
+Soft shadows (PCF)
 Cached Shadows
 Early-Z
 Hi-Z
