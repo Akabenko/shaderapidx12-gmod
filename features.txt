@@ -38,6 +38,7 @@ G-Buffer with MSAA support
 Octahedron normal vector encoding
 Encoded Velocity Buffer
 Bicubic Lightmaps
+Baked Light Indexing
 BC7 BC6H support
 VTF version v7.6
 Low latency
