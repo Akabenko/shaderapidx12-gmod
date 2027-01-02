@@ -27,7 +27,7 @@ For Vulkan wrapper usage, use:
 4. Download last release of [DXVK](https://github.com/doitsujin/dxvk/releases).
 5. Install `dxgi.dll` to `steamapps\common\GarrysMod\bin\`**win64**.
 <br>Game will not start without `dxgi.dll` from DXVK. See [Using vkd3d-proton](https://github.com/HansKristian-Work/vkd3d-proton#using-vkd3d-proton). You can place `d3d12core.dll` to `steamapps\common\GarrysMod\win64`, but then `System32\D3D12Core.dll` can override the `d3d12core.dll`, so use `steamapps\common\GarrysMod\` folder for `d3d12core.dll` file.
-### RenderDoc Linux VKD3D
+### [RenderDoc](https://renderdoc.org/) Linux VKD3D
 Use launch params:
 ```cpp
 ENABLE_VULKAN_RENDERDOC_CAPTURE=1 WINEDLLOVERRIDES="wsock32=n,b" %command% -shaderapi shaderapidx12
